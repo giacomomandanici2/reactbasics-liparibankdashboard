@@ -32,12 +32,14 @@ export const loginAsync = createAsyncThunk<
 const authSlice = createSlice({
   name: 'auth',
   initialState,
+  // i reducers sono delle funzioni che modificano lo state in base a delle action che inviamo
   reducers: {
     logout: (state) => {
       state.user = null;
       state.isAuthenticated = false;
     },
   },
+  // gli extraReducers sono dei reducers che reagiscono a delle action esterne, in questo caso per mezzo di createAsyncThunk, che genera automaticamente delle action per pending, fulfilled e rejected
   extraReducers: (builder) => {
     builder
       .addCase(loginAsync.pending, (state) => {

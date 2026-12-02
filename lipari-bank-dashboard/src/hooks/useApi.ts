@@ -11,7 +11,7 @@ interface UseApiResult<T> {
   error: ApiError | null;
   refetch: () => void;
 }
-
+// Custom hook 
 export function useApi<T>(url: string): UseApiResult<T> {
   const [data, setData] = useState<T | null>(null);
   const [isLoading, setIsLoading] = useState(true);

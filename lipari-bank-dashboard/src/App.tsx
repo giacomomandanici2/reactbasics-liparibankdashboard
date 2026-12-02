@@ -6,6 +6,7 @@ import AccountsPage from "./features/dashboard/AccountsPage";
 import LoginPage from "./features/dashboard/components/LoginPage";
 import NotFoundPage from "./features/dashboard/components/NotFoundPage";
 import DashboardPage from "./features/dashboard/DashboardPage";
+import MovementsPage from "./features/dashboard/MovementsPage";
 import { BrowserRouter, Route, Routes } from "react-router-dom";
 
 function App() {
@@ -17,6 +18,7 @@ function App() {
           <Route element={<AppShell />}>
             <Route path="/dashboard" element={<DashboardPage />} />
             <Route path="/accounts" element={<AccountsPage />} />
+            <Route path="/movements" element={<MovementsPage />} />
             <Route
               path="/accounts/:accountId"
               element={<AccountDetailPage />}

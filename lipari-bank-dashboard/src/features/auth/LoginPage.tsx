@@ -18,6 +18,7 @@ export function LoginPage() {
     formState: { errors, isValid, isSubmitting },
   } = useForm<LoginFormValues>({ mode: "onChange" });
 
+  // login sfruttando thunk
   const onSubmit = async (data: LoginFormValues) => {
     try {
       await login(data.email, data.password);

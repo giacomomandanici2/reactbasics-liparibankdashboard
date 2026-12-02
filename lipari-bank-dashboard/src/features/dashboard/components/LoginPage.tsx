@@ -14,6 +14,7 @@ export default function LoginPage() {
   const navigate = useNavigate();
   const location = useLocation();
 
+  // uncontroller form usando react hook form
   const {
     register,
     handleSubmit,

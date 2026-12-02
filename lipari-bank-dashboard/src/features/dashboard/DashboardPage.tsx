@@ -15,6 +15,8 @@ export interface Account {
 export default function DashboardPage() {
   const { data: movements } = useApi<Movement[]>("/api/movements");
 
+  // custom hook per inglobare al suo interno tutto quello che mi serve quando si viene a richiamare una api e poterlo poi utilizzarlo in diverse parti dove serve
+  // custom hook -> CENTRALIZZARE CODICE RIUTILIZZABILE
   const {
     data: accounts,
     isLoading,

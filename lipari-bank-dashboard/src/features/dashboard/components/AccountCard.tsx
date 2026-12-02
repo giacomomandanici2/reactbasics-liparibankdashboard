@@ -9,12 +9,6 @@ interface Account {
   badge: "PRIVATE" | "BUSINESS";
 }
 
-// Trasforma AccountCard aggiungendo state:
-
-// Aggiungi useState per isRefreshing (boolean)
-// Pulsante "🔄 Aggiorna" che setta isRefreshing = true, attende 1s con setTimeout, poi torna a false
-// Pulsante disabilitato durante il refresh
-
 export default function AccountCard(account: Account) {
   const [isRefreshing, setIsRefreshing] = useState(false);
   const navigate = useNavigate();

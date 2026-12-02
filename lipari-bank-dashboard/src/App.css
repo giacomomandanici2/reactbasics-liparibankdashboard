@@ -44,6 +44,13 @@ aside {
     color: #e53935;
 }
 
+.movements-page {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    text-align: left;
+}
+
 .accounts-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));

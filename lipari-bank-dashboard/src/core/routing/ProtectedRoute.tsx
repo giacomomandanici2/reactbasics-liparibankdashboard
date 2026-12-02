@@ -10,9 +10,11 @@ export function ProtectedRoute() {
   const isLoading = useAppSelector(selectAuthLoading);
   const location = useLocation();
 
+  // ProtectedRoute controlla lo stato Redux: se è in caricamento mostra "Caricamento...", se non è autenticato reindirizza a /login salvando la posizione di origine in location.state, altrimenti renderizza il figlio tramite <Outlet />
+
   if (isLoading) return <div>Caricamento...</div>;
   if (!isAuthenticated) {
-    return <Navigate to="/login" state={{ from: location }} replace />;
+    return <Navigate to="/login" state={{ from: location }} replace />; // 
   }
   return <Outlet />;
 }

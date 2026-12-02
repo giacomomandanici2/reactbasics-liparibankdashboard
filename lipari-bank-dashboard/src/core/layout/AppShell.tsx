@@ -2,6 +2,8 @@ import { Outlet } from "react-router-dom";
 import Header from "./Header";
 import Sidebar from "./Sidebar";
 
+// componente che contiene header e sidebar e che vengono sempre mostrati
+// in ogni route grazie ad <Outlet/> che permette tutto ciò.
 function AppShell() {
   return (
     <div className="app-shell">
