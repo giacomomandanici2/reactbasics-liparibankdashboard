@@ -41,7 +41,9 @@ export function LoginPage() {
     >
       <form
         style={{
-          backgroundColor: "#f0f0f0",
+          backgroundColor: "var(--bg-elevated)",
+          color: "var(--text)",
+          border: "1px solid var(--border)",
           padding: "50px",
           borderRadius: "5px",
         }}
@@ -59,7 +61,10 @@ export function LoginPage() {
           />
           <div>
             {errors.email && (
-              <span style={{ color: "red", fontSize: "14px" }} className="error">
+              <span
+                style={{ color: "var(--danger)", fontSize: "14px" }}
+                className="error"
+              >
                 {errors.email.message}
               </span>
             )}
@@ -77,7 +82,10 @@ export function LoginPage() {
             })}
           />
           {errors.password && (
-            <span style={{ color: "red", fontSize: "14px" }} className="error">
+            <span
+              style={{ color: "var(--danger)", fontSize: "14px" }}
+              className="error"
+            >
               {errors.password.message}
             </span>
           )}

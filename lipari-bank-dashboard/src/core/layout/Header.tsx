@@ -16,8 +16,9 @@ function Header() {
   return (
     <div
       style={{
-        backgroundColor: theme.theme === "light" ? "#f0f0f0" : "#333",
-        color: theme.theme === "light" ? "#000" : "#fff",
+        backgroundColor: "var(--bg-header)",
+        color: "var(--text-h)",
+        borderBottom: "1px solid var(--border)",
         padding: "10px",
         display: "flex",
         justifyContent: "space-between",

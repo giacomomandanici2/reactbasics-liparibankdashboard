@@ -45,7 +45,9 @@ export default function LoginPage() {
     >
       <form
         style={{
-          backgroundColor: "#f0f0f0",
+          backgroundColor: "var(--bg-elevated)",
+          color: "var(--text)",
+          border: "1px solid var(--border)",
           padding: "50px",
           borderRadius: "5px",
         }}
@@ -63,7 +65,7 @@ export default function LoginPage() {
           <div>
             {errors.email && (
               <span
-                style={{ color: "red", fontSize: "14px" }}
+                style={{ color: "var(--danger)", fontSize: "14px" }}
                 className="error"
               >
                 {errors.email.message}
@@ -82,14 +84,19 @@ export default function LoginPage() {
             })}
           />
           {errors.password && (
-            <span style={{ color: "red", fontSize: "14px" }} className="error">
+            <span
+              style={{ color: "var(--danger)", fontSize: "14px" }}
+              className="error"
+            >
               {errors.password.message}
             </span>
           )}
         </div>
 
         {authError && (
-          <div style={{ color: "red", fontSize: "14px" }}>{authError}</div>
+          <div style={{ color: "var(--danger)", fontSize: "14px" }}>
+            {authError}
+          </div>
         )}
 
         <button type="submit" disabled={!isValid || isSubmitting}>

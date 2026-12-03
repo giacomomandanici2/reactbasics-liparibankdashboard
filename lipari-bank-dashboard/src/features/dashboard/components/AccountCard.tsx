@@ -38,7 +38,10 @@ export default function AccountCard(account: Account) {
         <span
           style={{
             backgroundColor:
-              account.badge === "PRIVATE" ? "AccentColor" : "green",
+              account.badge === "PRIVATE"
+                ? "var(--accent)"
+                : "var(--success)",
+            color: "var(--bg)",
             borderRadius: 10,
             padding: "4px 8px",
           }}

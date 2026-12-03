@@ -26,7 +26,9 @@ export function TransferForm() {
           flexDirection: "column",
           gap: "10px",
           padding: "10px",
-          backgroundColor: "#f0f0f0",
+          backgroundColor: "var(--bg-elevated)",
+          color: "var(--text)",
+          border: "1px solid var(--border)",
           borderRadius: "5px",
         }}
       >

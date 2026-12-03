@@ -10,11 +10,11 @@ interface TransactionItemProps {
 const typeMap: any = {
   CREDIT: {
     label: "↑ Entrata",
-    color: "green",
+    color: "var(--success)",
   },
   DEBIT: {
     label: "↓ Uscita",
-    color: "red",
+    color: "var(--danger)",
   },
 } as const;
 

@@ -11,7 +11,11 @@ export default function MovementRow(movement: Movement) {
         {new Intl.DateTimeFormat("it-IT").format(new Date(movement.date))}
       </h3>
       <p>Descrizione:{movement.description}</p>
-      <p style={{ color: movement.amount > 0 ? "green" : "red" }}>
+      <p
+        style={{
+          color: movement.amount > 0 ? "var(--success)" : "var(--danger)",
+        }}
+      >
         Importo:{" "}
         {new Intl.NumberFormat("it-IT", {
           style: "currency",
